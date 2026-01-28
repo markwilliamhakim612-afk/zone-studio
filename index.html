@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LensStudio Pro - Professional Photography Services</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <a href="#" class="logo"><i class="fas fa-camera"></i> LensStudio Pro</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="#" class="btn btn-secondary" id="login-btn">Login</a>
+                    <a href="#" class="btn btn-primary" id="booking-btn">Book Session</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Capture Life's Beautiful Moments</h1>
+            <p>Professional photography services for weddings, portraits, and special events</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+                <a href="#" class="btn btn-secondary" id="hero-booking-btn">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Services Section -->
+        <section class="section" id="services">
+            <div class="container">
+                <h2 class="section-title">Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <i class="fas fa-ring"></i>
+                        <h3>Portrait Sessions</h3>
+                        <p>Professional headshots, family portraits, and personal branding photography. Perfect lighting and composition guaranteed.</p>
+                        <p><strong>Starting at $300</strong></p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-calendar-alt"></i>
+                        <h3>Event Photography</h3>
+                        <p>Corporate events, parties, and celebrations. We'll capture every important moment of your special occasion.</p>
+                        <p><strong>Starting at $800</strong></p>
+                    </div>
+                    <div class="service-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Online Courses</h3>
+                        <p>Learn professional photography techniques from our expert instructors. Self-paced courses for all skill levels.</p>
+                        <p><strong>Starting at $99</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="section" id="portfolio" style="background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">Our Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>Wedding Collection</h3>
+                            <p>Beautiful moments from recent weddings</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>Portrait Gallery</h3>
+                            <p>Professional headshots and family portraits</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>Corporate Events</h3>
+                            <p>Professional event photography</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-overlay">
+                            <h3>Creative Sessions</h3>
+                            <p>Artistic and creative photography projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section class="section" id="courses">
+            <div class="container">
+                <h2 class="section-title">Photography Courses</h2>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-thumbnail">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-price">$149</div>
+                            <h3>Photography Fundamentals</h3>
+                            <p>Master the basics of photography including composition, lighting, and camera settings. Perfect for beginners.</p>
+                            <ul style="margin: 1rem 0;">
+                                <li>10 comprehensive video lessons</li>
+                                <li>Downloadable resources</li>
+                                <li>Certificate of completion</li>
+                                <li>Lifetime access</li>
+                            </ul>
+                            <button class="btn btn-primary" data-course="fundamentals">Enroll Now</button>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-thumbnail">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-price">$249</div>
+                            <h3>Advanced Lighting Techniques</h3>
+                            <p>Learn professional lighting setups for portraits, products, and events. Advanced techniques revealed.</p>
+                            <ul style="margin: 1rem 0;">
+                                <li>15 detailed video tutorials</li>
+                                <li>Lighting setup diagrams</li>
+                                <li>Live Q&A sessions</li>
+                                <li>Equipment recommendations</li>
+                            </ul>
+                            <button class="btn btn-primary" data-course="lighting">Enroll Now</button>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-thumbnail">
+                            <i class="fas fa-business-time"></i>
+                        </div>
+                        <div class="course-content">
+                            <div class="course-price">$399</div>
+                            <h3>Photography Business Mastery</h3>
+                            <p>Turn your passion into profit. Learn how to start and grow a successful photography business.</p>
+                            <ul style="margin: 1rem 0;">
+                                <li>20+ hours of content</li>
+                                <li>Business templates included</li>
+                                <li>Marketing strategies</li>
+                                <li>Pricing worksheets</li>
+                            </ul>
+                            <button class="btn btn-primary" data-course="business">Enroll Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section" style="background: #f8f9fa;">
+            <div class="container">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div style="color: #f39c12; font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+                        <p>"Absolutely amazing work! Our wedding photos exceeded all expectations. Professional, creative, and captured every special moment perfectly."</p>
+                        <h4 style="margin-top: 1rem;">- Sarah & Mike Johnson</h4>
+                    </div>
+                    <div class="service-card">
+                        <div style="color: #f39c12; font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+                        <p>"The portrait session was fantastic. Great direction and the final images were stunning. Will definitely book again!"</p>
+                        <h4 style="margin-top: 1rem;">- Jennifer Chen</h4>
+                    </div>
+                    <div class="service-card">
+                        <div style="color: #f39c12; font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+                        <p>"Professional, punctual, and produced incredible results for our corporate event. Highly recommended!"</p>
+                        <h4 style="margin-top: 1rem;">- Tech Solutions Inc.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Client Dashboard (Hidden by default) -->
+    <div id="client-dashboard" class="dashboard">
+        <div class="container">
+            <div class="dashboard-header">
+                <div>
+                    <h2>Welcome back, <span id="client-name">Client</span>!</h2>
+                    <p>Your photos are ready for preview and download</p>
+                </div>
+                <button class="btn btn-secondary" id="logout-btn">Logout</button>
+            </div>
+
+            <div class="section">
+                <h3>Your Photo Galleries</h3>
+                <div class="gallery-grid">
+                    <div class="photo-card">
+                        <div class="photo-watermark">PREVIEW</div>
+                        <div class="photo-actions">
+                            <button class="btn btn-primary btn-small" data-payment="photo1">Purchase ($25)</button>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-watermark">PREVIEW</div>
+                        <div class="photo-actions">
+                            <button class="btn btn-primary btn-small" data-payment="photo2">Purchase ($25)</button>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-watermark">PREVIEW</div>
+                        <div class="photo-actions">
+                            <button class="btn btn-primary btn-small" data-payment="photo3">Purchase ($25)</button>
+                        </div>
+                    </div>
+                    <div class="photo-card">
+                        <div class="photo-watermark">PREVIEW</div>
+                        <div class="photo-actions">
+                            <button class="btn btn-primary btn-small" data-payment="photo4">Purchase ($25)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem; padding: 1.5rem; background: #fff; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    <h4>Gallery: Wedding Session - March 2025</h4>
+                    <p><strong>Total Photos:</strong> 45 images</p>
+                    <p><strong>Package Options:</strong></p>
+                    <div style="margin: 1rem 0;">
+                        <button class="btn btn-primary" data-payment="package-basic" style="margin-right: 1rem;">Basic Package - $299 (15 edited photos)</button>
+                        <button class="btn btn-primary" data-payment="package-premium">Premium Package - $599 (All 45 photos + prints)</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>Your Enrolled Courses</h3>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-content">
+                            <h3>Photography Fundamentals</h3>
+                            <div style="background: #e1e1e1; height: 8px; border-radius: 4px; margin: 1rem 0;">
+                                <div style="background: #f39c12; height: 100%; width: 75%; border-radius: 4px;"></div>
+                            </div>
+                            <p>Progress: 75% complete</p>
+                            <button class="btn btn-primary">Continue Learning</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel (Hidden by default) -->
+    <div id="admin-panel" class="admin-panel">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>Admin Dashboard</h2>
+                <button class="btn btn-secondary" id="admin-logout-btn">Logout</button>
+            </div>
+
+            <div class="admin-tabs">
+                <button class="admin-tab active" data-tab="clients">Client Management</button>
+                <button class="admin-tab" data-tab="uploads">Photo Uploads</button>
+                <button class="admin-tab" data-tab="courses">Course Management</button>
+                <button class="admin-tab" data-tab="bookings">Bookings</button>
+                <button class="admin-tab" data-tab="analytics">Analytics</button>
+            </div>
+
+            <div id="admin-clients" class="admin-content active">
+                <h3>Client Management</h3>
+                <div style="margin-bottom: 2rem;">
+                    <button class="btn btn-primary" id="add-client-btn">Add New Client</button>
+                </div>
+                <div style="background: #fff; border-radius: 10px; padding: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <thead>
+                            <tr style="border-bottom: 2px solid #e1e1e1;">
+                                <th style="text-align: left; padding: 1rem;">Name</th>
+                                <th style="text-align: left; padding: 1rem;">Email</th>
+                                <th style="text-align: left; padding: 1rem;">Session Type</th>
+                                <th style="text-align: left; padding: 1rem;">Status</th>
+                                <th style="text-align: left; padding: 1rem;">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid #e1e1e1;">
+                                <td style="padding: 1rem;">Sarah Johnson</td>
+                                <td style="padding: 1rem;">sarah@email.com</td>
+                                <td style="padding: 1rem;">Wedding</td>
+                                <td style="padding: 1rem;"><span style="background: #27ae60; color: white; padding: 0.25rem 0.75rem; border-radius: 15px; font-size: 0.8rem;">Photos Delivered</span></td>
+                                <td style="padding: 1rem;">
+                                    <button class="btn btn-secondary" style="padding: 0.25rem 0.75rem; margin-right: 0.5rem;">View Gallery</button>
+                                    <button class="btn btn-primary" style="padding: 0.25rem 0.75rem;">Upload Photos</button>
+                                </td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid #e1e1e1;">
+                                <td style="padding: 1rem;">Mike Chen</td>
+                                <td style="padding: 1rem;">mike@email.com</td>
+                                <td style="padding: 1rem;">Portrait</td>
+                                <td style="padding: 1rem;"><span style="background: #f39c12; color: white; padding: 0.25rem 0.75rem; border-radius: 15px; font-size: 0.8rem;">Processing</span></td>
+                                <td style="padding: 1rem;">
+                                    <button class="btn btn-secondary" style="padding: 0.25rem 0.75rem; margin-right: 0.5rem;">View Details</button>
+                                    <button class="btn btn-primary" style="padding: 0.25rem 0.75rem;">Upload Photos</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="admin-uploads" class="admin-content">
+                <h3>Photo Upload Center</h3>
+                <div class="form-group">
+                    <label>Select Client</label>
+                    <select>
+                        <option>Choose a client...</option>
+                        <option>Sarah Johnson - Wedding Session</option>
+                        <option>Mike Chen - Portrait Session</option>
+                        <option>Jennifer Smith - Event Photography</option>
+                    </select>
+                </div>
+                <div class="upload-area" onclick="document.getElementById('photo-upload').click()">
+                    <i class="fas fa-cloud-upload-alt" style="font-size: 3rem; color: #ccc; margin-bottom: 1rem;"></i>
+                    <p>Click to upload photos or drag and drop</p>
+                    <p style="color: #666; font-size: 0.9rem;">Supports JPG, PNG, RAW formats</p>
+                    <input type="file" id="photo-upload" multiple accept="image/*" style="display: none;">
+                </div>
+                <div style="margin-top: 2rem;">
+                    <button class="btn btn-primary">Process & Upload Photos</button>
+                </div>
+            </div>
+
+            <div id="admin-courses" class="admin-content">
+                <h3>Course Management</h3>
+                <div style="margin-bottom: 2rem;">
+                    <button class="btn btn-primary" id="add-course-btn">Add New Course</button>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-content">
+                            <h3>Photography Fundamentals</h3>
+                            <p><strong>Enrolled:</strong> 45 students</p>
+                            <p><strong>Revenue:</strong> $6,705</p>
+                            <div style="margin-top: 1rem;">
+                                <button class="btn btn-secondary" style="margin-right: 0.5rem;">Edit Course</button>
+                                <button class="btn btn-primary">View Analytics</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-content">
+                            <h3>Advanced Lighting</h3>
+                            <p><strong>Enrolled:</strong> 23 students</p>
+                            <p><strong>Revenue:</strong> $5,727</p>
+                            <div style="margin-top: 1rem;">
+                                <button class="btn btn-secondary" style="margin-right: 0.5rem;">Edit Course</button>
+                                <button class="btn btn-primary">View Analytics</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="admin-bookings" class="admin-content">
+                <h3>Booking Management</h3>
+                <div style="background: #fff; border-radius: 10px; padding: 1.5rem; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                    <h4>Upcoming Sessions</h4>
+                    <div style="margin-top: 1rem;">
+                        <div style="padding: 1rem; border-left: 4px solid #f39c12; background: #fff8f0; margin-bottom: 1rem;">
+                            <strong>Tomorrow - 2:00 PM</strong><br>
+                            Wedding Consultation - Sarah & John<br>
+                            Location: Studio
+                        </div>
+                        <div style="padding: 1rem; border-left: 4px solid #27ae60; background: #f0fff4; margin-bottom: 1rem;">
+                            <strong>March 15 - 10:00 AM</strong><br>
+                            Portrait Session - Emily Davis<br>
+                            Location: Outdoor Park
+                        </div>
+                        <div style="padding: 1rem; border-left: 4px solid #e74c3c; background: #fff0f0;">
+                            <strong>March 18 - 4:00 PM</strong><br>
+                            Corporate Event - Tech Corp<br>
+                            Location: Downtown Convention Center
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="admin-analytics" class="admin-content">
+                <h3>Analytics Dashboard</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h4>Total Revenue</h4>
+                        <div style="font-size: 2rem; font-weight: bold; color: #27ae60;">$24,350</div>
+                        <p style="color: #666;">This month</p>
+                    </div>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h4>Active Clients</h4>
+                        <div style="font-size: 2rem; font-weight: bold; color: #f39c12;">127</div>
+                        <p style="color: #666;">Total clients</p>
+                    </div>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h4>Course Sales</h4>
+                        <div style="font-size: 2rem; font-weight: bold; color: #3498db;">89</div>
+                        <p style="color: #666;">This month</p>
+                    </div>
+                    <div style="background: #fff; padding: 1.5rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+                        <h4>Bookings</h4>
+                        <div style="font-size: 2rem; font-weight: bold; color: #e67e22;">12</div>
+                        <p style="color: #666;">Next 30 days</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact" style="background: #333; color: white;">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Get In Touch</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #f39c12;">Contact Information</h3>
+                    <p style="margin-bottom: 0.5rem;"><i class="fas fa-phone" style="margin-right: 0.5rem; color: #f39c12;"></i> +1 (555) 123-4567</p>
+                    <p style="margin-bottom: 0.5rem;"><i class="fas fa-envelope" style="margin-right: 0.5rem; color: #f39c12;"></i> info@lensstudiopro.com</p>
+                    <p style="margin-bottom: 0.5rem;"><i class="fas fa-map-marker-alt" style="margin-right: 0.5rem; color: #f39c12;"></i> 123 Photography Ave, Creative District</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="#" style="color: #f39c12; font-size: 1.5rem; margin-right: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: #f39c12; font-size: 1.5rem; margin-right: 1rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: #f39c12; font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 1rem; color: #f39c12;">Send a Message</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Service</option>
+                                <option value="wedding">Wedding Photography</option>
+                                <option value="portrait">Portrait Session</option>
+                                <option value="event">Event Photography</option>
+                                <option value="course">Course Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <a href="#services">Wedding Photography</a>
+                    <a href="#services">Portrait Sessions</a>
+                    <a href="#services">Event Photography</a>
+                    <a href="#courses">Online Courses</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#" id="footer-login-btn">Client Login</a>
+                    <a href="#" id="footer-booking-btn">Book Session</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Photo Usage Rights</a>
+                </div>
+            </div>
+            <div style="border-top: 1px solid #555; padding-top: 1rem; margin-top: 2rem;">
+                <p>&copy; 2025 LensStudio Pro. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-close" id="login-close">&times;</div>
+            <h2>Client Login</h2>
+            <form id="login-form">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Login</button>
+                </div>
+                <div style="text-align: center; margin-top: 1rem;">
+                    <p>Demo Accounts:</p>
+                    <small style="color: #666;">
+                        Client: demo@client.com / password<br>
+                        Admin: admin@studio.com / admin123
+                    </small>
+                </div>
+                <div style="text-align: center; margin-top: 1rem;">
+                    <a href="#" id="signup-link" style="color: #f39c12;">Don't have an account? Sign up</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-close" id="booking-close">&times;</div>
+            <h2>Book a Session</h2>
+            <form id="booking-form">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="wedding">Wedding Photography</option>
+                        <option value="portrait">Portrait Session</option>
+                        <option value="event">Event Photography</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Preferred Date</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Additional Details</label>
+                    <textarea rows="3" placeholder="Tell us about your vision, location preferences, etc."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-close" id="payment-close">&times;</div>
+            <h2>Complete Your Purchase</h2>
+            <div id="payment-details">
+                <!-- Payment details will be populated by JavaScript -->
+            </div>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="1234 5678 9012 3456" required>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                        <label>Expiry Date</label>
+                        <input type="text" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-group">
+                        <label>CVV</label>
+                        <input type="text" placeholder="123" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Name on Card</label>
+                    <input type="text" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Complete Payment</button>
+            </form>
+            <div style="margin-top: 1rem; padding: 1rem; background: #f8f9fa; border-radius: 5px;">
+                <small style="color: #666;">
+                    <i class="fas fa-lock" style="margin-right: 0.5rem;"></i>
+                    Your payment information is secure and encrypted.
+                </small>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
